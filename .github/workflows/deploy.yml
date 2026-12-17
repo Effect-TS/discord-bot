@@ -11,7 +11,7 @@ on:
 jobs:
   deploy-discord-bot:
     name: Deploy discord-bot
-    runs-on: ubuntu-latest
+    runs-on: namespace-profile-linux-small
     concurrency: deploy-discord-bot
     steps:
       - uses: actions/checkout@v4
